@@ -5,14 +5,14 @@
 > the registry is authoritative, and verification is only meaningful
 > against the OCI referrers attached to the digests below.
 
-Updated: 2026-11-28T16:11:32Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/46163486195)
+Updated: 2026-11-29T16:16:09Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/46282700454)
 
 | Image | Tag | State | Upstream digest (latest) | Prod digest (served) | Quarantine | VEX req | Hold |
 |---|---|---|---|---|---|---|---|
-| dhi-node | 26-debian13 | ✅ current | `sha256:dee992f8941d9123721a20ca8260bcb31e9665f2583820735f6f7a9ab4fde9cb` | `sha256:dee992f8941d9123721a20ca8260bcb31e9665f2583820735f6f7a9ab4fde9cb` | `sha256:dee992f8941d` | true | — |
-| dhi-node | 24-debian13 | ✅ current | `sha256:4f76f8507955f0cd1700b532da30629030ef44cd15691d1df6146d405be29fa5` | `sha256:4f76f8507955f0cd1700b532da30629030ef44cd15691d1df6146d405be29fa5` | `sha256:4f76f8507955` | true | — |
-| dhi-python | 3-debian | ⛔ blocked | `sha256:41eb92496c2685833535984843c609368fa6e2b98dade88056ba425850288ba8` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:41eb92496c26` | true | — |
-| dhi-nvflare | 2-debian13 | ⛔ blocked | `sha256:8c698bc2a4bcbe029c95da3f0251e2a5388a88af79ac81b1a9b7d3f944c65475` | `sha256:ae90f4a35f22f7d20be1e849b38c6c64f6e96fd3a636595cd7f735d0a46fd107` | `sha256:8c698bc2a4bc` | true | — |
+| dhi-node | 26-debian13 | ✅ current | `sha256:6958e0e098f46d5fa7bdeb22fe2386a803431e8d9cd8d7d06d038d48d228faef` | `sha256:6958e0e098f46d5fa7bdeb22fe2386a803431e8d9cd8d7d06d038d48d228faef` | `sha256:6958e0e098f4` | true | — |
+| dhi-node | 24-debian13 | ✅ current | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:184a88f3e3d7` | true | — |
+| dhi-python | 3-debian | ⛔ blocked | `sha256:a8e92d93087555d33a5f1e57f80a3e05d8e24d25ba5a045e36174c4c68a19c25` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:a8e92d930875` | true | — |
+| dhi-nvflare | 2-debian13 | ⛔ blocked | `sha256:47aeb8723e53ebc378dd4772e24c3a5fd60d63f4d069b9a1138bf1e2861e8d39` | `sha256:ae90f4a35f22f7d20be1e849b38c6c64f6e96fd3a636595cd7f735d0a46fd107` | `sha256:47aeb8723e53` | true | — |
 | dhi-regctl | 0-debian13 | ✅ current | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:e1af16134f84` | false | — |
 
 **States:** `current` prod serves the latest upstream digest · `stale` behind
