@@ -5,13 +5,13 @@
 > the registry is authoritative, and verification is only meaningful
 > against the OCI referrers attached to the digests below.
 
-Updated: 2026-11-29T16:16:09Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/46282700454)
+Updated: 2026-11-30T20:20:50Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/46503346993)
 
 | Image | Tag | State | Upstream digest (latest) | Prod digest (served) | Quarantine | VEX req | Hold |
 |---|---|---|---|---|---|---|---|
-| dhi-node | 26-debian13 | ✅ current | `sha256:6958e0e098f46d5fa7bdeb22fe2386a803431e8d9cd8d7d06d038d48d228faef` | `sha256:6958e0e098f46d5fa7bdeb22fe2386a803431e8d9cd8d7d06d038d48d228faef` | `sha256:6958e0e098f4` | true | — |
-| dhi-node | 24-debian13 | ✅ current | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:184a88f3e3d7` | true | — |
-| dhi-python | 3-debian | ⛔ blocked | `sha256:a8e92d93087555d33a5f1e57f80a3e05d8e24d25ba5a045e36174c4c68a19c25` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:a8e92d930875` | true | — |
+| dhi-node | 26-debian13 | ⛔ blocked | `sha256:5ce0671dae0571eba5a62d5ef0c6c81d15c3b33ea11673c6852edb14f9f46f5e` | `sha256:6958e0e098f46d5fa7bdeb22fe2386a803431e8d9cd8d7d06d038d48d228faef` | `sha256:5ce0671dae05` | true | — |
+| dhi-node | 24-debian13 | ⛔ blocked | `sha256:73eb652b17236626a4707e4377871645e7891ea67c8886f5a7cc5efa09e605f8` | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:73eb652b1723` | true | — |
+| dhi-python | 3-debian | ⛔ blocked | `sha256:e8b42dfa624fca10140536ae2244c711c772f8fd03ee2f860bfb482299a05f1d` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:e8b42dfa624f` | true | — |
 | dhi-nvflare | 2-debian13 | ⛔ blocked | `sha256:47aeb8723e53ebc378dd4772e24c3a5fd60d63f4d069b9a1138bf1e2861e8d39` | `sha256:ae90f4a35f22f7d20be1e849b38c6c64f6e96fd3a636595cd7f735d0a46fd107` | `sha256:47aeb8723e53` | true | — |
 | dhi-regctl | 0-debian13 | ✅ current | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:e1af16134f84` | false | — |
 
