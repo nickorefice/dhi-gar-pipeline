@@ -5,7 +5,7 @@
 > the registry is authoritative, and verification is only meaningful
 > against the OCI referrers attached to the digests below.
 
-Updated: 2026-12-06T16:33:31Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/47672362523)
+Updated: 2026-12-07T20:52:12Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/47914636940)
 
 | Image | Tag | State | Upstream digest (latest) | Prod digest (served) | Quarantine | VEX req | Hold |
 |---|---|---|---|---|---|---|---|
