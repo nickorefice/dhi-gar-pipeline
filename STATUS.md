@@ -5,13 +5,13 @@
 > the registry is authoritative, and verification is only meaningful
 > against the OCI referrers attached to the digests below.
 
-Updated: 2026-12-12T00:30:05Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/48905703678)
+Updated: 2026-12-12T23:06:26Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/49037822424)
 
 | Image | Tag | State | Upstream digest (latest) | Prod digest (served) | Quarantine | VEX req | Hold |
 |---|---|---|---|---|---|---|---|
 | dhi-node | 26-debian13 | ⛔ blocked | `sha256:6f16981930549a2566f40704a89f93fa9aba484d9dcc97d60923296abc311745` | `sha256:6958e0e098f46d5fa7bdeb22fe2386a803431e8d9cd8d7d06d038d48d228faef` | `sha256:6f1698193054` | true | — |
 | dhi-node | 24-debian13 | ⛔ blocked | `sha256:0b4f7d07a01fafd48c90550ca69ca62917349d7c295b4a88c087e71aea11cb6f` | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:0b4f7d07a01f` | true | — |
-| dhi-python | 3-debian | ⛔ blocked | `sha256:c63a19f1ccf0160f18ffaeec7ad70ccf95f6489e21dca02541d0e13173a6cbd8` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:c63a19f1ccf0` | true | — |
+| dhi-python | 3-debian | ⛔ blocked | `sha256:47987f0722d43e4e3f750af4a3f4d1bd7f8354405d0429f1eb65f24331dd68ca` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:47987f0722d4` | true | — |
 | dhi-nvflare | 2-debian13 | ✅ current | `sha256:bcbaf3d492e6b48f927dd64c907ebb2db32eee009281570a65a231bb736af1d5` | `sha256:bcbaf3d492e6b48f927dd64c907ebb2db32eee009281570a65a231bb736af1d5` | `sha256:bcbaf3d492e6` | true | — |
 | dhi-regctl | 0-debian13 | ✅ current | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:e1af16134f84` | false | — |
 
