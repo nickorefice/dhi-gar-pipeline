@@ -5,7 +5,7 @@
 > the registry is authoritative, and verification is only meaningful
 > against the OCI referrers attached to the digests below.
 
-Updated: 2026-12-25T14:48:04Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/51801635611)
+Updated: 2026-12-26T14:10:27Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/51958755651)
 
 | Image | Tag | State | Upstream digest (latest) | Prod digest (served) | Quarantine | VEX req | Hold |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Updated: 2026-12-25T14:48:04Z · [run](https://github.com/nickorefice/dhi-gar-pi
 | dhi-node | 24-debian13 | ⛔ blocked | `sha256:1358b5eba9e6a28d22b27370b7c32ca2a8f5fe83879445978801405a5616d9dd` | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:1358b5eba9e6` | true | — |
 | dhi-python | 3-debian | ⛔ blocked | `sha256:393c812988d0d42812baba8228df37c2b71527039eabe41487e5b6bee83bd624` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:393c812988d0` | true | — |
 | dhi-nvflare | 2-debian13 | ⛔ blocked | `sha256:e8fb2069a1a8e0a0a4f996262ca5bcc6e7ece597194e18c08c4bb9fcc38c271a` | `sha256:77d73f9eb3af1582d0f48cef1e4bb4a26a8f075949179fe0bc6d21a1e32fceb6` | `sha256:e8fb2069a1a8` | true | — |
-| dhi-regctl | 0-debian13 | ⛔ blocked | `sha256:d2e4d4405e87591bf2c09b93ab052baac2e1dfe2213a50a6d3868a3c8359d560` | `sha256:e1af16134f84db83d15c3027bb5904c6be13e7494006772e2ae221466ec846fa` | `sha256:d2e4d4405e87` | false | — |
+| dhi-regctl | 0-debian13 | ✅ current | `sha256:dfd84ebfeb496abaafb846eac12df13f6f3c8d381fc87fbc68b3fa1dc0e76808` | `sha256:dfd84ebfeb496abaafb846eac12df13f6f3c8d381fc87fbc68b3fa1dc0e76808` | `sha256:dfd84ebfeb49` | false | — |
 
 **States:** `current` prod serves the latest upstream digest · `stale` behind
 upstream, the next poll acts · `blocked` synced but a gate refused promotion ·
