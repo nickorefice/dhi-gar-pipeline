@@ -5,14 +5,14 @@
 > the registry is authoritative, and verification is only meaningful
 > against the OCI referrers attached to the digests below.
 
-Updated: 2026-12-31T15:18:23Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/52988664010)
+Updated: 2027-01-01T15:50:29Z · [run](https://github.com/nickorefice/dhi-gar-pipeline/actions/runs/53160975770)
 
 | Image | Tag | State | Upstream digest (latest) | Prod digest (served) | Quarantine | VEX req | Hold |
 |---|---|---|---|---|---|---|---|
 | dhi-node | 26-debian13 | ⛔ blocked | `sha256:b1ccd655383121a22864503a1955176da45e0c674ccf47e7e9cc4a29bf264860` | `sha256:2793c73455a6213b1df9d4c665e4b16aadf4bdcbaff5c621008d66b4bd47e03c` | `sha256:b1ccd6553831` | true | — |
 | dhi-node | 24-debian13 | ⛔ blocked | `sha256:8fcb9970d5e80d20ba1c30dd09f3d5d1fd373d6e61d21f7bd8f81cc275010ffb` | `sha256:184a88f3e3d7473df9f06c01b5d78a4d100c26f99500418a5442a12a598f629d` | `sha256:8fcb9970d5e8` | true | — |
-| dhi-python | 3-debian | ⛔ blocked | `sha256:50f649ec1daf691d8e6d4717fa99fc73424fa2ded099817f1de431b364108832` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:50f649ec1daf` | true | — |
-| dhi-nvflare | 2-debian13 | ⛔ blocked | `sha256:d21235e89c5595c694625cd7f57c49cf2ec018db4075f78d5ecb0617b661128b` | `sha256:77d73f9eb3af1582d0f48cef1e4bb4a26a8f075949179fe0bc6d21a1e32fceb6` | `sha256:d21235e89c55` | true | — |
+| dhi-python | 3-debian | ⛔ blocked | `sha256:b4f7d664c50bffe12d36d597ad8e8ac4e61c51926236b2cfa3a8a6d8e4bdf789` | `sha256:ac18385fab4463424ca98f364a8a5b904271dbf681f1c06b14b191108b4080ae` | `sha256:b4f7d664c50b` | true | — |
+| dhi-nvflare | 2-debian13 | ⛔ blocked | `sha256:7338532a9a152c2d762612d46e777bfa1ac1968618f3714c46c1ec06d581c3b7` | `sha256:77d73f9eb3af1582d0f48cef1e4bb4a26a8f075949179fe0bc6d21a1e32fceb6` | `sha256:7338532a9a15` | true | — |
 | dhi-regctl | 0-debian13 | ✅ current | `sha256:87e237645853845d935c885c22b416e86089d4f25ebfae6bc8214562fa405560` | `sha256:87e237645853845d935c885c22b416e86089d4f25ebfae6bc8214562fa405560` | `sha256:87e237645853` | false | — |
 
 **States:** `current` prod serves the latest upstream digest · `stale` behind
